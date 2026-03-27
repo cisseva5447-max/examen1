@@ -1,0 +1,80 @@
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;/*on peut pas l'utiliser sans dipleyflex*/
+    align-items: center;
+    background-color: gray;
+    color: white;
+}
+.calculatrice{
+    background-color: black;
+    border-radius: 15px;
+    width: 400px;
+    padding: 20px;
+    font-weight: bold;
+}
+.texte{
+    border-radius: 50%;
+    background-color: rgb(210, 178, 178);
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.ecran{
+    background-color: rgb(155, 153, 153);
+    border-radius: 3px;
+    border: none;
+    height: 65px;
+    width: 95%;
+    text-align: right;
+    font-size: 30px;
+    margin-bottom: 15px;
+    font-weight: bold;
+
+}
+.boutons{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 15px;
+}
+button{
+    border-radius: 50%;
+    height: 70px;
+    width: 70px;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+.gray{
+    background-color: gray;
+    font-weight: bold;
+}
+.orange{
+    background-color: orange;
+    color: white;
+    font-weight: bold;
+}
+.chiffre{
+    background-color: rgb(72, 71, 71);
+    color: white;
+    font-weight: bold;
+}
+.chiffre0{
+    grid-column: span 2;
+    width: 90%;
+    border-radius: 50px;
+    text-align: left;
+    padding-left: 20px;
+}
+.gray:hover{
+    background-color: white;
+}
+.orange:hover{
+    background-color: rgb(138, 81, 2);
+}
+.chiffre:hover{
+    background-color: rgb(28, 27, 27);
+}
