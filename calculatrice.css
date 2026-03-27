@@ -7,22 +7,7 @@ body{
     background-color: gray;
     color: white;
 }
-.calculatrice{
-    background-color: black;
-    border-radius: 15px;
-    width: 400px;
-    padding: 20px;
-    font-weight: bold;
-}
-.texte{
-    border-radius: 50%;
-    background-color: rgb(210, 178, 178);
-    padding: 10px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-bottom: 15px;
-}
+
 .ecran{
     background-color: rgb(155, 153, 153);
     border-radius: 3px;
